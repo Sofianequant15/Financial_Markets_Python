@@ -1,0 +1,9 @@
+# Fixed before the first out-of-sample evaluation of the US equity V1.
+[benchmark]
+symbol = "SPY"
+frequency = "daily"
+price_field = "adjusted_close"
+
+[evaluation]
+annualization_sessions = 252
+exposure_multipliers = [1.0, 1.25]
